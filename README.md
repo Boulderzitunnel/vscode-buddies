@@ -2,7 +2,7 @@
 
 # VS Code Buddies
 
-![icon](https://github.com/Boulderzitunnel/vscode-buddies/raw/main/icon.png)
+![icon](https://raw.githubusercontent.com/Boulderzitunnel/vscode-buddies/main/icon.png)
 </div>    
 
 <p align="center">
@@ -15,11 +15,14 @@
 </p>
 
 
-![screenshot](https://github.com/Boulderzitunnel/vscode-buddies/raw/main/docs/source/_static/winter.gif)
+![screenshot](https://raw.githubusercontent.com/Boulderzitunnel/vscode-buddies/main/winter.gif)
 
 ## Table of Contents
  - [Installation](#installation)
  - [Using VS Code Buddies](#using-vs-code-pets)
+ - [Translations](#translation)
+ - [Credits](#credits)
+ - [Thank you](#thank-you)
 
 ## Installation
 
@@ -41,18 +44,52 @@ Congrats on installing joy! Enjoy interacting with these cute pixelated pets. Re
 
 After installing, open the command palette with `Ctrl+Shift+P` on Windows/Linux or `Cmd(⌘)+Shift+P` on MacOS.  
 
-Run the "Start pet coding session" command (`vscode-buddies.start`) to see a cat in VS Code:
+Run the "Start pet coding session" command (`vscode-pets.start`) to see a cat in VS Code:
 
-![Default view](https://github.com/Boulderzitunnel/vscode-buddies/raw/main/docs/source/_static/pet-in-default-explorer.png)
+![Default view](https://raw.githubusercontent.com/Boulderzitunnel/vscode-buddies/main/pet-in-default-explorer.png)
 
-[Now checkout the documentation to see what else is possible!](https://github.com/Boulderzitunnel/vscode-buddies#readme)
+[Now checkout the documentation to see what else is possible!](https://tonybaloney.github.io/vscode-pets/)
 
 Some important things you can do:
 
-- [Add lots of pets](https://github.com/Boulderzitunnel/vscode-buddies#readme)
-- [Change the background](https://github.com/Boulderzitunnel/vscode-buddies#readme)
-- [Throw a ball and play with the pets](https://github.com/Boulderzitunnel/vscode-buddies#readme)
+- [Add lots of pets](https://tonybaloney.github.io/vscode-pets/pets/#adding-additional-pets)
+- [Change the background](https://tonybaloney.github.io/vscode-pets/themes/)
+- [Throw a ball and play with the pets](https://tonybaloney.github.io/vscode-pets/pets/#throwing-a-ball)
 
-## License
+## Translation
 
-MIT
+Visit the [Crowdin Project](https://crowdin.com/project/vscode-pets) in case you'd like to help with the translations. It will be synced automatically to the repository. You can also request a new language in the [Discussions](https://crowdin.com/project/vscode-pets/discussions) section.
+
+## Credits
+
+The cat animations were designed by [seethingswarm](https://seethingswarm.itch.io/catset). The dog media assets for this extension were designed by [NVPH Studio](https://nvph-studio.itch.io/dog-animation-4-different-dogs). 
+
+The winter theme is original artwork by [Kiana Mosser](https://www.instagram.com/kianamosser/) created for VS Code Pets.
+
+The forest theme was designed by [edermunizz](https://edermunizz.itch.io/free-pixel-art-forest). The castle assets were created using artwork by [GuttyKreum](https://guttykreum.itch.io/gothic-castle-game-assets).
+
+[Marc Duiker](https://twitter.com/marcduiker) created the Clippy, Rocky, Zappy, rubber duck, snake, cockatiel, Ferris the crab, and Mod the dotnet bot media assets.
+
+[Elthen](https://twitter.com/pixelthen) created the fox media assets.
+
+[Karen Rustad Tölva](https://www.aldeka.net) designed the original concept of Ferris the crab.
+
+[Kevin Huang](https://github.com/kevin2huang) created the Akita inu media assets.
+
+The turtle animations were designed by enkeefe using [Pixelart](https://www.pixilart.com/draw).
+
+The horse animations were adapted by [Chris Kent](https://github.com/thechriskent) from assets by [Onfe](https://onfe.itch.io/horse-sprite-with-rider-asset-pack). 
+
+[Kennet Shin](https://github.com/WoofWoof0) created the snail media assets.
+
+The frog animations were created by [seethingswarm](https://seethingswarm.itch.io/frogpack).
+
+[Jessie Ferris](https://github.com/jeferris) created the panda media assets.
+
+Squirrel animations were adapted by [Chris Kent](https://github.com/thechriskent) from assets by [Azdner](https://azdner.itch.io/).
+
+Skeleton animations were adapted by [Chris Kent](https://github.com/thechriskent) from assets by [MonoPixelArt](https://monopixelart.itch.io/).
+
+## Thank you
+
+Thanks to all the [contributors](https://github.com/Boulderzitunnel/vscode-buddies/graphs/contributors) to this project.
